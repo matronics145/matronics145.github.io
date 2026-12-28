@@ -6,41 +6,41 @@
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#ffffff;color:#0b2a5c;
-  font:14px/1.7 "Courier New",Courier,monospace;
+  font:18px/1.7 "Courier New",Courier,monospace;
   display:flex;align-items:center;justify-content:center}
-#w{width:100%;max-width:500px;margin:24px;padding:30px 28px;
-  background:#f8fbff;border:1px solid #e3ecfc;border-radius:22px;
-  box-shadow:0 12px 36px rgba(26,86,219,.1);}
-.brand{font-size:12px;letter-spacing:.3em;text-transform:uppercase;
-  color:#1a56db;margin-bottom:6px;font-weight:bold}
-.phone{font-size:10px;letter-spacing:.15em;color:#6e8fc7;margin-bottom:6px}
-.sub{font-size:11px;color:#3b6fc4;margin-bottom:24px}
-.row{display:flex;justify-content:space-between;min-height:28px;
-  align-items:center;gap:8px;padding:2px 0}
-.lbl{color:#4a76c4;white-space:nowrap;font-size:12px;letter-spacing:.06em;
+#w{width:100%;max-width:800px;margin:32px;padding:48px 44px;
+  background:#f8fbff;border:1px solid #e3ecfc;border-radius:28px;
+  box-shadow:0 16px 48px rgba(26,86,219,.1);}
+.brand{font-size:16px;letter-spacing:.3em;text-transform:uppercase;
+  color:#1a56db;margin-bottom:8px;font-weight:bold}
+.phone{font-size:13px;letter-spacing:.15em;color:#6e8fc7;margin-bottom:8px}
+.sub{font-size:14px;color:#3b6fc4;margin-bottom:30px}
+.row{display:flex;justify-content:space-between;min-height:38px;
+  align-items:center;gap:10px;padding:4px 0}
+.lbl{color:#4a76c4;white-space:nowrap;font-size:15px;letter-spacing:.06em;
   text-transform:uppercase;}
-.val{text-align:right;word-break:break-all;font-weight:bold}
-.val.ok{color:#0a7d2c;background:#e4f6e9;padding:3px 10px;border-radius:999px;font-size:12px;}
-.val.warn{color:#a66a00;background:#fbefd9;padding:3px 10px;border-radius:999px;font-size:12px;}
-.val.err{color:#c23636;background:#fbe6e6;padding:3px 10px;border-radius:999px;font-size:12px;}
+.val{text-align:right;word-break:break-all;font-weight:bold;font-size:17px;}
+.val.ok{color:#0a7d2c;background:#e4f6e9;padding:5px 14px;border-radius:999px;font-size:15px;}
+.val.warn{color:#a66a00;background:#fbefd9;padding:5px 14px;border-radius:999px;font-size:15px;}
+.val.err{color:#c23636;background:#fbe6e6;padding:5px 14px;border-radius:999px;font-size:15px;}
 .dim{color:#8ca7d6}
-.btn{padding:15px 0;background:#1a56db;color:#fff;border:none;width:100%;
-  border-radius:12px;box-shadow:0 6px 16px rgba(26,86,219,.25);
+.btn{padding:20px 0;background:#1a56db;color:#fff;border:none;width:100%;
+  border-radius:16px;box-shadow:0 8px 20px rgba(26,86,219,.25);
   transition:background .15s ease, transform .15s ease;
-  font:bold 13px/1 "Courier New",Courier,monospace;cursor:pointer;
+  font:bold 16px/1 "Courier New",Courier,monospace;cursor:pointer;
   text-transform:uppercase;letter-spacing:.1em;text-align:center}
-.btn.ghost{background:#fff;color:#1a56db;border:1px solid #1a56db;margin-top:10px;
-  padding:10px 0;font-size:11px;box-shadow:none}
+.btn.ghost{background:#fff;color:#1a56db;border:1px solid #1a56db;margin-top:14px;
+  padding:14px 0;font-size:14px;box-shadow:none}
 .btn:hover:not(:disabled){background:#1443ab;transform:translateY(-1px)}
 .btn.ghost:hover:not(:disabled){border-color:#1443ab;color:#1443ab;background:#f0f5ff}
 .btn:disabled{background:#e3ecfc;color:#9db6de;border-color:#e3ecfc;box-shadow:none;cursor:not-allowed}
-#timing{margin-top:16px;font-size:11px;color:#0a0;min-height:16px;
+#timing{margin-top:22px;font-size:14px;color:#0a0;min-height:20px;
   word-break:break-all}
-.log{font-size:11px;color:#3b6fc4;max-height:26vh;overflow:auto;
-  white-space:pre-wrap;word-break:break-all;margin-top:10px}
+.log{font-size:14px;color:#3b6fc4;max-height:26vh;overflow:auto;
+  white-space:pre-wrap;word-break:break-all;margin-top:14px}
 #hout{color:#3b6fc4}
 #out{color:#355e9e}
-#note{margin-top:18px;font-size:11px;color:#1a56db;min-height:18px;text-align:center}
+#note{margin-top:24px;font-size:14px;color:#1a56db;min-height:20px;text-align:center}
 body.done #note{color:#0a0}
 body.fail #note{color:#d33}
 a{color:#1a56db}
