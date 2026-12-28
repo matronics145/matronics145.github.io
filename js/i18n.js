@@ -1,4 +1,4 @@
-/* GamerReady i18n: language auto-detection + strings for the host UI.
+/* Matronics i18n: language auto-detection + strings for the host UI.
    Detection order: ?lang=xx URL param -> localStorage("gr_lang") ->
    navigator.language (region stripped) -> English.
    Classic script (works on the old PS4 WebKit). ES5 syntax on purpose. */
