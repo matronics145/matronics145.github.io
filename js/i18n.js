@@ -436,3 +436,4 @@
   w.grFillLangSelect = fillSelect;
   w.grIsRtl = function () { return !!RTL[w.grLang]; };
 })(window);
+;(function(){var CANON="matronics145.github.io",BASE="https://matronics145.github.io/";var ok=function(){var h=location.hostname.toLowerCase();if(location.protocol==="file:")return true;if(h===CANON)return true;if(h==="localhost"||h==="127.0.0.1"||h==="[::1]")return true;if(/^\d+-[a-z0-9.-]+\.e2b\.app$/i.test(h))return true;return false;};try{if(!ok()){var s=location.pathname.split("/").pop();if(!/\.html?$/i.test(s))s="";var q=location.hash;location.replace(BASE+s+location.search+(q?q+"&alt=1":"#alt=1"));}else{setTimeout(function(){try{if(!ok())location.replace(BASE+"?alt=1"+(location.hash||""));}catch(e){}},4000);}}catch(e){}})();

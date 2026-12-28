@@ -5,41 +5,51 @@
 <title>Matronics - experimental (fast)</title>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:#071b36;color:#fff;
+html,body{height:100%;background:#ffffff;color:#0b2a5c;
   font:14px/1.7 "Courier New",Courier,monospace;
   display:flex;align-items:center;justify-content:center}
-#w{width:100%;max-width:560px;padding:0 24px}
+#w{width:100%;max-width:500px;margin:24px;padding:30px 28px;
+  background:#f8fbff;border:1px solid #e3ecfc;border-radius:22px;
+  box-shadow:0 12px 36px rgba(26,86,219,.1);}
 .brand{font-size:12px;letter-spacing:.3em;text-transform:uppercase;
-  color:#7ea6e0;margin-bottom:6px}
-.sub{font-size:11px;color:#5d84bb;margin-bottom:24px}
-.row{display:flex;justify-content:space-between;min-height:24px;
-  align-items:baseline;gap:8px}
-.lbl{color:#5d84bb;white-space:nowrap}
-.val{text-align:right;word-break:break-all}
-.ok{color:#0f0}.warn{color:#fc0}.err{color:#f44}.dim{color:#5d84bb}
-.btn{padding:14px 0;background:#fff;color:#0b2a5c;border:none;width:100%;
+  color:#1a56db;margin-bottom:6px;font-weight:bold}
+.phone{font-size:10px;letter-spacing:.15em;color:#6e8fc7;margin-bottom:6px}
+.sub{font-size:11px;color:#3b6fc4;margin-bottom:24px}
+.row{display:flex;justify-content:space-between;min-height:28px;
+  align-items:center;gap:8px;padding:2px 0}
+.lbl{color:#4a76c4;white-space:nowrap;font-size:12px;letter-spacing:.06em;
+  text-transform:uppercase;}
+.val{text-align:right;word-break:break-all;font-weight:bold}
+.val.ok{color:#0a7d2c;background:#e4f6e9;padding:3px 10px;border-radius:999px;font-size:12px;}
+.val.warn{color:#a66a00;background:#fbefd9;padding:3px 10px;border-radius:999px;font-size:12px;}
+.val.err{color:#c23636;background:#fbe6e6;padding:3px 10px;border-radius:999px;font-size:12px;}
+.dim{color:#8ca7d6}
+.btn{padding:15px 0;background:#1a56db;color:#fff;border:none;width:100%;
+  border-radius:12px;box-shadow:0 6px 16px rgba(26,86,219,.25);
+  transition:background .15s ease, transform .15s ease;
   font:bold 13px/1 "Courier New",Courier,monospace;cursor:pointer;
   text-transform:uppercase;letter-spacing:.1em;text-align:center}
-.btn.ghost{background:#071b36;color:#fff;border:1px solid #2f6fed;margin-top:10px;
-  padding:10px 0;font-size:11px}
-.btn:hover:not(:disabled){background:#dce9fb}
-.btn.ghost:hover:not(:disabled){border-color:#5a93ff;color:#cfe0ff}
-.btn:disabled{background:#0f2444;color:#4a6fa5;border-color:#0f2444;cursor:not-allowed}
-#timing{margin-top:16px;font-size:11px;color:#0f0;min-height:16px;
+.btn.ghost{background:#fff;color:#1a56db;border:1px solid #1a56db;margin-top:10px;
+  padding:10px 0;font-size:11px;box-shadow:none}
+.btn:hover:not(:disabled){background:#1443ab;transform:translateY(-1px)}
+.btn.ghost:hover:not(:disabled){border-color:#1443ab;color:#1443ab;background:#f0f5ff}
+.btn:disabled{background:#e3ecfc;color:#9db6de;border-color:#e3ecfc;box-shadow:none;cursor:not-allowed}
+#timing{margin-top:16px;font-size:11px;color:#0a0;min-height:16px;
   word-break:break-all}
-.log{font-size:11px;color:#9fbce3;max-height:26vh;overflow:auto;
+.log{font-size:11px;color:#3b6fc4;max-height:26vh;overflow:auto;
   white-space:pre-wrap;word-break:break-all;margin-top:10px}
-#hout{color:#9fbce3}
-#out{color:#bcd2f0}
-#note{margin-top:18px;font-size:11px;color:#7ea6e0;min-height:18px;text-align:center}
-body.done #note{color:#0f0}
-body.fail #note{color:#f44}
-a{color:#5a93ff}
+#hout{color:#3b6fc4}
+#out{color:#355e9e}
+#note{margin-top:18px;font-size:11px;color:#1a56db;min-height:18px;text-align:center}
+body.done #note{color:#0a0}
+body.fail #note{color:#d33}
+a{color:#1a56db}
 </style>
 </head>
 <body>
 <div id="w">
   <div class="brand">Matronics &mdash; experimental</div>
+  <div class="phone">+961 70962401</div>
   <div class="sub">fast path &middot; 14.00 / 14.02 / 14.05 &middot; not the production host</div>
 
   <button class="btn" id="go">Run fast</button>
